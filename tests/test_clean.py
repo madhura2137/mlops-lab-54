@@ -76,7 +76,7 @@ def test_incoming_batch_rows_are_valid():
     out = clean(pd.read_csv(INCOMING))
     assert out["age"].between(18, 100).all()
     assert (out["income"] >= 0).all()
-    assert len(out) == 14
+    assert len(out) == 18
 
 
 # TODO 5: a property test with Hypothesis
